@@ -66,7 +66,7 @@ A versão sai dos commits desde a última tag, via [git-cliff](https://git-cliff
 | Commit | Em 0.x | Em 1.x ou maior |
 | --- | --- | --- |
 | Breaking change (`feat!:`, `BREAKING CHANGE:`) | minor | major |
-| `feat` | minor | minor |
+| `feat` | patch | minor |
 | Qualquer outro tipo (`fix`, `chore`, `docs`...) | patch | patch |
 
 Merge commits, commits `chore(release)` e commits fora do padrão Conventional Commits são ignorados.
