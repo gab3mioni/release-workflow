@@ -127,7 +127,7 @@ jobs:
           sort_commits = "oldest"
 
           [bump]
-          features_always_bump_minor = true
+          features_always_bump_minor = false
           breaking_always_bump_major = false
           EOF
             echo "GIT_CLIFF_CONFIG=$RUNNER_TEMP/cliff.toml" >> "$GITHUB_ENV"
